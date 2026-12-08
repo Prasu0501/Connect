@@ -1,0 +1,101 @@
+{
+  "theme": "Light",
+  "archetype": "4 - Swiss & High-Contrast (Academic / Enterprise ERP)",
+  "colors": {
+    "primary": "#0F4C81",
+    "secondary": "#FFFFFF",
+    "background": "#F5F7FA",
+    "surface": "#FFFFFF",
+    "text_primary": "#1D3557",
+    "text_secondary": "#475569",
+    "accent_success": "#28A745",
+    "accent_warning": "#F4A261",
+    "accent_error": "#E63946",
+    "border": "#E2E8F0",
+    "hover_primary": "#0c3d67"
+  },
+  "typography": {
+    "headings": "Poppins",
+    "body": "Inter",
+    "rules": [
+      "Use Poppins SemiBold for all headings (H1-H6) to provide institutional character.",
+      "Use Inter Regular for all body text, tables, and UI elements for high legibility.",
+      "Headings should have tight letter spacing (tracking-tight).",
+      "Labels, overlines, and table headers MUST be Uppercase + Tiny + Wide Spacing (tracking-[0.1em] or [0.2em])."
+    ]
+  },
+  "layout_and_spacing": {
+    "shell": "Enterprise Dashboard Shell (Fixed Top Nav + Left Sidebar Navigation)",
+    "grid_system": "The 'Control Room' Grid",
+    "rules": [
+      "Always start with grid-cols-1 for mobile, expand to grid-cols-3 or 4 for desktop data views.",
+      "Use dense, data-rich spacing in functional areas (gap-4 or gap-6).",
+      "Containers with borders must have internal padding (p-6) to prevent text collision.",
+      "Grid items must be direct children. Use h-full to stretch items to match neighbors."
+    ]
+  },
+  "surface_strategies": {
+    "dashboard_cards": "Flat solid background, sharp 1px border (border-slate-200), subtle rounded-md corners, no dropshadows.",
+    "headers_nav": "Solid white background with a hard bottom/right border to separate from content. No glassmorphism.",
+    "buttons": "Flat solid colors. Use Primary (#0F4C81) for primary actions. High contrast text.",
+    "badges": "Flat color backgrounds for statuses (Success Green for Available, Warning Orange for In Class, etc.)."
+  },
+  "components": {
+    "general": "Use Shadcn UI components heavily customized to look like enterprise ERP software (Blackboard/Canvas/SAP).",
+    "specifics": {
+      "cards": "Remove default heavy shadows. Make them look structural and objective.",
+      "tables": "Dense rows, crisp borders, alternating row colors (bg-slate-50) for readability in data-heavy screens.",
+      "navigation": "Prominent sidebar with active state highlights in PPSU Academic Blue."
+    }
+  },
+  "icons": "lucide-react (Standard Shadcn) - use crisp, simple outlines. Ensure stroke width is consistent.",
+  "media": {
+    "campus_buildings": [
+      {
+        "url": "https://images.unsplash.com/photo-1632988663082-4bac2c1847a0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwyfHx1bml2ZXJzaXR5JTIwY2FtcHVzJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzgxODQ2ODYwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern university campus building",
+        "usage": "Login screen background, Admin dashboard hero"
+      },
+      {
+        "url": "https://images.pexels.com/photos/19193975/pexels-photo-19193975.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Sunny university building",
+        "usage": "Login page alternate or institutional banner"
+      }
+    ],
+    "faculty_portraits": [
+      {
+        "url": "https://images.unsplash.com/photo-1574281570877-bd815ebb50a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHx1bml2ZXJzaXR5JTIwcHJvZmVzc29yJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxODQ2ODYwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Male professor portrait",
+        "usage": "Faculty Profile, Mentor Discovery"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758685847747-597ce085906e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHx1bml2ZXJzaXR5JTIwcHJvZmVzc29yJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzgxODQ2ODYwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Female professor portrait",
+        "usage": "Faculty Profile, Mentor Discovery"
+      }
+    ],
+    "student_photos": [
+      {
+        "url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxjb2xsZWdlJTIwc3R1ZGVudHMlMjBncm91cCUyMHN0dWR5fGVufDB8fHx8MTc4MTg0Njg2MHww&ixlib=rb-4.1.0&q=85",
+        "description": "Group of students collaborating",
+        "usage": "Project Collaboration Hub, Student Dashboard"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxjb2xsZWdlJTIwc3R1ZGVudHMlMjBncm91cCUyMHN0dWR5fGVufDB8fHx8MTc4MTg0Njg2MHww&ixlib=rb-4.1.0&q=85",
+        "description": "Students with laptop",
+        "usage": "Student Skill Discovery, Dashboard"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Primary is PPSU Academic Blue (#0F4C81). Use Light Gray (#F5F7FA) for backgrounds, and White (#FFFFFF) for card/surface backgrounds. Do not use generic tailwind blue/indigo.",
+    "Avoid neon colors, startup gradients, and playful elements. The platform must feel like an official Enterprise University ERP.",
+    "Layout should be dense, enterprise-grade, mirroring Oracle PeopleSoft/Blackboard Learn/Canvas LMS. Use a fixed Top Nav and Left Sidebar shell.",
+    "Ensure Poppins is used for headings and Inter for body text.",
+    "Cards and containers should have flat borders (1px) and minimal to no drop shadows to maintain a structural, data-heavy look.",
+    "CRITICAL: All interactive and key informational elements MUST include a 'data-testid' attribute (e.g., data-testid='login-submit-button').",
+    "Use pure HTML + Tailwind for structural layouts, and customized Shadcn components for forms, inputs, tables, and dialogs.",
+    "Write code in .js files as instructed by the user's constraints. Do not use .tsx.",
+    "Always explicitly set text color on hover states (e.g., hover:bg-[#0F4C81] hover:text-white) to prevent accessibility issues."
+  ]
+}
